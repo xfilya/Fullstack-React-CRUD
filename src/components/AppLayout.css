@@ -1,0 +1,87 @@
+﻿.app-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.site-header {
+    border-bottom: 1px solid #dddddd;
+    background: #ffffff;
+}
+
+.site-header-inner,
+.site-footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 0;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    padding: 6px 10px;
+    border-radius: 8px;
+    color: #555555;
+}
+
+.nav-link-active {
+    background: #222222;
+    color: #ffffff;
+}
+
+.auth-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 40px;
+}
+
+.auth-email {
+    max-width: 180px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #666666;
+    font-size: 14px;
+}
+
+.page-content {
+    flex: 1;
+    padding: 24px 0 40px;
+}
+
+.site-footer {
+    margin-top: auto;
+    border-top: 1px solid #dddddd;
+    background: #ffffff;
+}
+
+.site-footer p {
+    margin: 6px 0 0;
+    color: #666666;
+}
+
+@media (max-width: 900px) {
+    .site-header-inner,
+    .site-footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .auth-box {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+}
